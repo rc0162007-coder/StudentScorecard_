@@ -7,9 +7,15 @@ export default {
     extend: {
       colors: {
         theme: {
-          primary: '#0ea5e9',  // Sky blue
-          secondary: '#1e40af', // Dark blue for text
-          accent: '#38bdf8',   // Light sky blue
+          bg: '#0f172a',
+          surface: '#111827',
+          primary: '#7c3aed',
+          secondary: '#22d3ee',
+          accent: '#f472b6',
+          muted: '#cbd5e1',
+          success: '#34d399',
+          warning: '#fbbf24',
+          danger: '#fb7185',
         },
       },
     },

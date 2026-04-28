@@ -2,29 +2,18 @@
 
 function StudentsSummary() {
   return (
-    <div className="w-200 flex items-center justify-between border border-sky-900">
-        <div className="flex flex-col border border-r-sky-900 flex-1 p-2 relative inline-block group cursor-pointer hover:bg-sky-400/10">
-            <div className="flex flex-col">
-            <span className="text-sky-900">TOTAL</span>
-            <span className="text-sky-400 text-5xl font-bold">4</span>
-            </div>
-            <span className="absolute left-0 bottom-0 h-[2px] w-0 bg-sky-400 transition-all duration-300 group-hover:w-full"></span>
+    <div className='grid w-full gap-4 md:grid-cols-3'>
+      {[
+        { label: 'TOTAL', value: 4 },
+        { label: 'PASSED', value: 4 },
+        { label: 'AVG SCORE', value: 4 },
+      ].map((stat) => (
+        <div key={stat.label} className='group rounded-[1.5rem] border border-theme-secondary/20 bg-theme-surface/80 p-6 text-white shadow-[0_15px_40px_rgba(34,211,238,0.08)] transition hover:-translate-y-1 hover:border-theme-accent/40 hover:bg-theme-surface/95'>
+          <span className='block text-sm uppercase tracking-[0.25em] text-theme-muted'>{stat.label}</span>
+          <span className='mt-4 block text-5xl font-extrabold text-theme-primary'>{stat.value}</span>
+          <span className='absolute left-0 bottom-0 h-1 w-0 bg-gradient-to-r from-theme-primary to-theme-accent transition-all duration-300 group-hover:w-full'></span>
         </div>
-        <div className="flex flex-col border border-r-sky-900 flex-1 p-2 relative inline-block group cursor-pointer hover:bg-sky-400/10">
-            <div className="flex flex-col">
-                 <span className="text-sky-900">PASSED</span>
-            <span className="text-sky-400 text-5xl font-bold">4</span>
-            </div>
-            <span className="absolute left-0 bottom-0 h-[2px] w-0 bg-sky-400 transition-all duration-300 group-hover:w-full"></span>
-        </div>
-        <div className="flex flex-col  flex-1 p-2 relative inline-block group cursor-pointer hover:bg-sky-400/10">
-            <div className="flex flex-col">
-                 <span className="text-sky-900">AVG SCORE</span>
-            <span className="text-sky-400 text-5xl font-bold">4</span>
-            </div>
-              <span className="absolute left-0 bottom-0 h-[2px] w-0 bg-sky-400 transition-all duration-300 group-hover:w-full"></span>
-
-        </div>
+      ))}
     </div>
   )
 }

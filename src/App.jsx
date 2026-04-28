@@ -25,12 +25,15 @@ function App() {
 
 
   return (
-    // <div className='w-full flex flex-col items-center gap-10 p-20 h-full bg-gray-900'>
-    <div className='w-full flex flex-col items-center gap-10 p-20 h-full bg-sky-200'>
-    <Heading/>
-    <AddStudent students={students} setStudents={setStudents}/>
-    <StudentsSummary/>
-    <AllDetails students={students} updateScore={updateScore}/>
+    <div className='w-full min-h-screen flex flex-col items-center gap-10 p-10 page-bg text-theme-muted'>
+      <div className='w-full max-w-6xl rounded-[2rem] border border-theme-secondary/20 bg-theme-surface/90 p-8 shadow-[0_30px_80px_rgba(14,165,233,0.12)] backdrop-blur-xl'>
+        <Heading/>
+        <div className='space-y-10'>
+          <AddStudent students={students} setStudents={setStudents}/>
+          <StudentsSummary/>
+          <AllDetails students={students} updateScore={updateScore}/>
+        </div>
+      </div>
     </div>
   )
 }

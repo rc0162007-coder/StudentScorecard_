@@ -2,8 +2,10 @@ import React from 'react'
 
 function Heading() {
   return (
-    <div className='flex w-200 justify-center items-center py-10 pb-15 h-10 border border-b-sky-500 border-t-0 border-x-0'>
-        <h1 className='text-left w-full text-sky-900 text-5xl  font-extrabold '>STUDENT<span className='text-sky-500' style={{textShadow:"5px 5px 50px #0ea5e9"}}> SCOREBOARD</span></h1>
+    <div className='flex w-full justify-center items-center rounded-[1.75rem] border border-theme-secondary/30 bg-theme-bg/80 px-6 py-8 text-center shadow-[0_15px_50px_rgba(124,58,237,0.18)] glow-pulse float-in'>
+      <h1 className='text-left w-full text-white text-5xl font-extrabold'>
+        STUDENT<span className='ml-2 text-theme-accent shimmer-text'> SCOREBOARD</span>
+      </h1>
     </div>
   )
 }

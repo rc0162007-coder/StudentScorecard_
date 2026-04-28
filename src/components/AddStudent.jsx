@@ -36,25 +36,39 @@ function AddStudent({students,setStudents}) {
 
 
   return (
-    <div>
-        <div className="w-200 flex flex-col">
-            <div className="flex justify-between items-center text-sky-900 border-1 border-sky-900 border-b-0 py-3 px-4">
-                <div className="w-35 text-s flex justify-between items-center">
-                <span className="inline-block rounded-full w-3 h-3 bg-sky-400"></span>
-                <h4>Register Student</h4>
-                </div>
-                <span className="text-xs">NEW ENTRY</span>
-            </div>
-
-            <div className="text-sky-900 flex border-0">
-                <input type="text" name="" placeholder="STUDENT NAME" id="" className="flex-1 p-5 border-1 outline-0 focus:outline-2 focus:outline-white" value={newStudent.name} onChange={(e)=>handleNameChange(e.target.value)}/>
-                <input type="text" name="" id="" placeholder="SCORE (0-100)"  className="flex-1 p-5 border-1  outline-0 focus:outline-2 focus:outline-white" value={newStudent.score} onChange={(e)=>handleScoreChange(e.target.value)}/>
-                <button className="w-30 p-5 border-1 cursor-pointer border-t-sky-900 hover:bg-sky-400" onClick={submitStudent}>+ ADD</button>
-            </div>
-
-
+    <div className='w-full rounded-[1.75rem] border border-theme-secondary/20 bg-theme-surface/80 shadow-[0_20px_50px_rgba(34,211,238,0.12)]'>
+      <div className='flex flex-col gap-4 p-6'>
+        <div className='flex flex-wrap items-center justify-between gap-4 rounded-3xl border border-theme-secondary/20 bg-theme-bg/80 px-5 py-4 text-theme-muted'>
+          <div className='flex items-center gap-3 text-white'>
+            <span className='inline-flex h-3.5 w-3.5 rounded-full bg-theme-primary shadow-[0_0_12px_rgba(124,58,237,0.5)]'></span>
+            <h4 className='text-lg font-semibold'>Register Student</h4>
+          </div>
+          <span className='text-xs uppercase tracking-[0.2em] text-theme-accent'>New Entry</span>
         </div>
 
+        <div className='flex flex-col gap-3 md:flex-row'>
+          <input
+            type='text'
+            placeholder='Student name'
+            className='flex-1 rounded-3xl border border-theme-secondary/20 bg-theme-bg/90 px-5 py-4 text-white outline-none transition focus:border-theme-primary focus:ring-2 focus:ring-theme-primary/30'
+            value={newStudent.name}
+            onChange={(e) => handleNameChange(e.target.value)}
+          />
+          <input
+            type='text'
+            placeholder='Score (0-100)'
+            className='flex-1 rounded-3xl border border-theme-secondary/20 bg-theme-bg/90 px-5 py-4 text-white outline-none transition focus:border-theme-primary focus:ring-2 focus:ring-theme-primary/30'
+            value={newStudent.score}
+            onChange={(e) => handleScoreChange(e.target.value)}
+          />
+          <button
+            className='rounded-3xl bg-theme-primary px-7 py-4 text-sm font-semibold uppercase tracking-[0.1em] text-white transition hover:bg-theme-secondary hover:text-theme-bg'
+            onClick={submitStudent}
+          >
+            + Add
+          </button>
+        </div>
+      </div>
     </div>
   )
 }
